@@ -1,6 +1,6 @@
 # Dhiyaan Nirmal
 
-CS at Purdue. I build backend systems and LLM agents, and I like measuring them against a real baseline.
+CS at Purdue, graduating May 2028.
 
 Previously a software engineering intern at TBD.vote, Overclock Labs (Akash Network) and Tyrex.
 
